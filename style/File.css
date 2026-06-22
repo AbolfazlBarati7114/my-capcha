@@ -1,0 +1,116 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-size: 20px;
+    background-color: #00B4A0;
+    font-family: "Roboto";
+}
+
+.Box {
+    position: relative;
+    position: absolute;
+    width: 400px;
+    height: 450px;
+    /* filter: blur(4px); */
+    left: 36%;
+    top: 15%;
+    overflow: hidden;
+    transition: all .5s;
+    border-radius: 30px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    background-color: #ffff;
+}
+
+.my-name {
+    position: absolute;
+    font-size: 18px;
+    top: 3%;
+    left: 35%;
+}
+
+.Line {
+    width: 300px;
+    height: 1px;
+    background-color: black;
+    position: absolute;
+    top: 13%;
+    left: 12%;
+}
+
+.menu-icon {
+    position: absolute;
+    background-color: #ffff;
+    padding: 10px;
+    right: 30px;
+    top: 20px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.RandomNumber {
+    letter-spacing: 20px;
+    position: absolute;
+    top: 30%;
+    color: #00B4A0;
+    left: 32%;
+}
+input:focus{
+    outline: none;
+}
+.Box input {
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    border-radius: 10px;
+    border: 1px solid gray;
+    text-align: center;
+    top: 53%;
+    /* left: 27%; */
+}
+.inp1{
+    left: 23%;
+}
+.inp2{
+    left: 38%;
+}
+.inp3{
+    left: 53%;
+}
+.inp4{
+    left: 68%;
+}
+
+.TextReason{
+    position: absolute;
+    font-size: 13px;
+    bottom: -16%;
+    left: 18%;
+    /* display: block; */
+    transition: all 1s;
+}
+
+.enter{
+    position: absolute;
+    /* display: none; */
+    font-size: 16px;
+    bottom: 6%;
+    left: 40%;
+    transition: all 1s;
+    cursor: pointer;
+}
+
+.HiddenBox{
+    position: relative;
+    position: absolute;
+    width: 400px;
+    height: 450px;
+    /* filter: blur(4px); */
+    left: 36%;
+    top: 15%;
+    overflow: hidden;
+    border-radius: 30px;
+    /* background-color: ; */
+    opacity: 1;
+    display: none;
+}

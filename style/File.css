@@ -114,3 +114,12 @@ input:focus{
     opacity: 1;
     display: none;
 }
+
+@media only screen and (max-width: 412px){
+
+	.Box{
+        left: 1.5%;
+        top: 24%;
+    }
+
+}
